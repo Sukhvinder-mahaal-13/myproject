@@ -1,0 +1,128 @@
+body{
+  background-color: #3a565c;
+}
+
+/* CONTACT SECTION */
+.contact{
+    width: 100%;
+    padding: 80px 0;
+}
+
+.contact h1{
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 40px;
+}
+
+/* MAIN BOX (same resume style) */
+.contact-container{
+    width: 80%;
+    margin: auto;
+
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 25px;
+
+    padding: 40px;
+}
+
+/* INTRO BOX */
+.contact-box{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact-box h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.contact-box p{
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* SOCIAL SECTION (same as yours) */
+.social-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* CARD */
+.social-card{
+    width: 180px;
+    height: 180px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    transition: 0.3s;
+
+    text-decoration: none;
+    color: white;
+}
+
+.social-card:hover{
+    transform: translateY(-10px);
+}
+
+/* ICON */
+.social-card i{
+    font-size: 70px;
+    margin-bottom: 15px;
+}
+
+.fa-github{
+    color: #ffffff;
+}
+
+.fa-linkedin{
+    color: #0A66C2;
+}
+
+.fa-instagram{
+    color: #E1306C;
+}
+
+.social-card h3{
+    font-size: 20px;
+}
+
+/* BUTTON */
+.contact-btn-box{
+    text-align: center;
+    margin-top: 40px;
+}
+
+.contact-btn{
+    text-decoration: none;
+
+    padding: 15px 30px;
+
+    border-radius: 30px;
+
+    background: #C4E2F5;
+    color: black;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.contact-btn:hover{
+    transform: scale(1.05);
+    background-color: #1591DC;
+}

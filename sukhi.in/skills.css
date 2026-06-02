@@ -1,0 +1,74 @@
+.skills-section{
+    width: 90%;
+    margin: auto;
+}
+
+.skills-section h2{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.skills-section h3{
+    margin: 30px 0 15px;
+}
+
+.skills-row{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill-card{
+    width: 130px;
+    height: 130px;
+color: rgb(0, 0, 0);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+
+    transition: 0.3s;
+}
+
+.skill-card:hover{
+    transform: translateY(-8px);
+    background-color: #7f99a1;
+}
+
+.skill-card i{
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.skill-card span{
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Colors */
+
+.fa-html5{color:#E34F26;}
+.fa-css3-alt{color:#1572B6;}
+.fa-js{color:#F7DF1E;}
+.fa-react{color:#61DAFB;}
+.fa-bootstrap{color:#7952B3;}
+
+.fa-node-js{color:#339933;}
+.fa-server{color:#ffffff;}
+
+.fa-database{color:#47A248;}
+.fa-table{color:#0FAAFF;}
+
+.fa-git-alt{color:#F05032;}
+.fa-github{color:#ffffff;}
+.fa-cloud{color:#4FC3F7;}
+.fa-rocket{color:#FF6B35;}
+body{
+  background-color: #3a565c;
+}
+
